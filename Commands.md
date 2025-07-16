@@ -1,4 +1,4 @@
-### Initialization
+## Initialization
 **Usage:** `mcr init`
 
 **Description:** Initialize the project with a file called `concrete.json`, containing the game version, loader and other things for the current instance. if required options not specified, terminal will ask about.
@@ -9,7 +9,7 @@
 
 ***
 
-### Installing Resources
+## Installing Resources
 
 **Usage:** `mcr install <resources...>`
 
@@ -34,7 +34,7 @@ both game version and loader can be used for advanced filtering like `<resource>
 
 ***
 
-### List of Resources
+## List of Resources
 
 **Usage:** `mcr list`
 
