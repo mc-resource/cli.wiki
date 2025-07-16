@@ -1,4 +1,6 @@
-### `mcr init`
+### Initialization
+**Usage:** `mcr init`
+
 **Description:** Initialize the project with a file called `concrete.json`, containing the game version, loader and other things for the current instance. if required options not specified, terminal will ask about.
 
 **Options:**
@@ -7,7 +9,9 @@
 
 ***
 
-### `mcr install <resources...>`
+### Installing Resources
+
+**Usage:** `mcr install <resources...>`
 
 **Description:** Installs the specified Resources from registry. if one of specified resources not found on the registry, terminal asks for another similar resource.
 - `modrinth@v2`: resources specified should be their slug or ID
@@ -30,6 +34,9 @@ both game version and loader can be used for advanced filtering like `<resource>
 
 ***
 
-### `mcr list`
+### List of Resources
+
+**Usage:** `mcr list`
+
 **Description:**
 Shows a list of all installed Resources and their version.
