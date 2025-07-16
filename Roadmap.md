@@ -1,4 +1,4 @@
-### Registry Support
+## Registry Support
 
 Currently, MCR Support for Loaders is defined as below:
 
